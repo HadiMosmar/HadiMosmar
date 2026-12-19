@@ -27,8 +27,7 @@ Currently seeking Summer 2027 internships in Business Consulting, Data Analytics
 
 ## Featured Project
 
-### Box Office Revenue Forecasting
-
+### [Box Office Revenue Forecasting](https://github.com/HadiMosmar/box-office-revenue-forecasting)
 An academic team project investigating how movie budgets, genres and release timing influence worldwide box office revenue.
 
 - Cleaned and processed 1,500 movie records using Python.
